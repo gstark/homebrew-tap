@@ -1,6 +1,6 @@
 cask "t3-code-mine" do
-  version "0.1.9-mine.202611252230"
-  sha256 "e0a20e78bcf839ac1a7d38081039feff50674276ae383f33dafa2ad88693b09a"
+  version "0.1.9-mine.202611271307"
+  sha256 "7c0da53fd2631f669f779f5e9ce9d9ea6da2cc05f3282c51ea4fd42493eda265"
 
   url "https://github.com/gstark/t3code/releases/download/v#{version}/T3-Code-#{version}-arm64.dmg"
   name "G$ Code (mine)"
