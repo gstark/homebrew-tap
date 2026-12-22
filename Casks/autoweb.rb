@@ -1,6 +1,6 @@
 cask "autoweb" do
-  version "0.1.0-202612120357"
-  sha256 "c925fb2ab980dfbaba842d043c807333f947383e8465242373f7130ce21b3b54"
+  version "0.1.0-202612221442"
+  sha256 "3410c60922059d5f73f0b00ea9a8f5913bc13222fbf905ec59ca197865d94953"
 
   url "https://github.com/gstark/autoweb/releases/download/v#{version}/Autoweb-#{version}-arm64.dmg"
   name "Autoweb"
