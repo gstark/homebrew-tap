@@ -1,6 +1,6 @@
 cask "reel" do
-  version "0.1.0-202611101701"
-  sha256 "21dc9cf019d9b37b23c12dec27f58774f42dba97ee764b8e95676e0e73f786a2"
+  version "0.1.0-202612221444"
+  sha256 "96725948dee21766a3d64e4b46005040700fd3a064509ee59c41129ba9a8dd2c"
 
   url "https://github.com/gstark/reel/releases/download/v#{version}/Reel-#{version}.zip"
   name "Reel"
