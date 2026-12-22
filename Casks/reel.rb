@@ -1,6 +1,6 @@
 cask "reel" do
-  version "0.1.0-202612221444"
-  sha256 "96725948dee21766a3d64e4b46005040700fd3a064509ee59c41129ba9a8dd2c"
+  version "0.2.0-202612221522"
+  sha256 "ba63f590b7b6c4d662ca2b641e977042c8c9f6209c8c95ec4f13a14e19185ec2"
 
   url "https://github.com/gstark/reel/releases/download/v#{version}/Reel-#{version}.zip"
   name "Reel"
@@ -8,7 +8,7 @@ cask "reel" do
   homepage "https://github.com/gstark/reel"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Reel.app"
 
